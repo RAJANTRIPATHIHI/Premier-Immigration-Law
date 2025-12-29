@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premier Immigration Law | Expert Immigration Attorneys</title>
+    <meta name="description" content="Experienced immigration attorneys helping individuals and families navigate complex immigration processes. Visa applications, green cards, citizenship, and more.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 5L35 12V20C35 28.5 28.5 35 20 38C11.5 35 5 28.5 5 20V12L20 5Z" fill="#1e40af" stroke="#1e40af" stroke-width="2"/>
+                        <path d="M20 15L15 18V23L20 26L25 23V18L20 15Z" fill="white"/>
+                    </svg>
+                    <span class="logo-text">Premier Immigration Law</span>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#services" class="nav-link" data-page="services">Services</a></li>
+                    <li><a href="#about" class="nav-link" data-page="about">About</a></li>
+                    <li><a href="#testimonials" class="nav-link" data-page="testimonials">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="page active">
+            <div class="hero">
+                <div class="hero-content">
+                    <div class="container">
+                        <div class="hero-text">
+                            <h1 class="hero-title">Your Trusted Immigration Law Partner</h1>
+                            <p class="hero-subtitle">Experienced attorneys dedicated to helping you achieve your American dream. We guide families, professionals, and businesses through every step of the immigration process.</p>
+                            <div class="hero-buttons">
+                                <button class="btn btn-primary" onclick="navigateToPage('contact')">Schedule Consultation</button>
+                                <button class="btn btn-secondary" onclick="navigateToPage('services')">Our Services</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.pexels.com/photos/5668858/pexels-photo-5668858.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Professional immigration attorney consultation">
+                </div>
+            </div>
+
+            <div class="features">
+                <div class="container">
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2">
+                                    <path d="M12 2L2 7v10c0 5.5 4.5 10 10 12 5.5-2 10-6.5 10-12V7l-10-5z"/>
+                                    <path d="M9 12l2 2 4-4"/>
+                                </svg>
+                            </div>
+                            <h3>25+ Years Experience</h3>
+                            <p>Decades of combined experience in immigration law, successfully handling thousands of cases.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M2 12h20"/>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                                </svg>
+                            </div>
+                            <h3>Multilingual Support</h3>
+                            <p>Our team speaks multiple languages to serve diverse communities with personalized attention.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                            </div>
+                            <h3>Personalized Approach</h3>
+                            <p>Every case is unique. We provide tailored legal strategies designed for your specific situation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <div class="container">
+                    <h2>Ready to Start Your Immigration Journey?</h2>
+                    <p>Contact us today for a confidential consultation with our experienced immigration attorneys.</p>
+                    <button class="btn btn-primary" onclick="navigateToPage('contact')">Get Started Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Our Immigration Services</h1>
+                    <p>Comprehensive legal solutions for all your immigration needs</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="https://images.pexels.com/photos/6077326/pexels-photo-6077326.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Family immigration services">
+                        </div>
+                        <div class="service-content">
+                            <h3>Family-Based Immigration</h3>
+                            <p>Reunite with your loved ones. We assist with family petitions, spousal visas, fiancé visas, and adjustment of status applications.</p>
+                            <ul class="service-list">
+                                <li>Marriage-based green cards</li>
+                                <li>K-1 Fiancé visas</li>
+                                <li>Family preference petitions</li>
+                                <li>Permanent residence applications</li>
+                            </ul>
+                            <button class="btn btn-outline" onclick="navigateToPage('contact')">Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Employment visa services">
+                        </div>
+                        <div class="service-content">
+                            <h3>Employment-Based Visas</h3>
+                            <p>Navigate work visa applications with confidence. We help professionals, skilled workers, and employers secure employment authorization.</p>
+                            <ul class="service-list">
+                                <li>H-1B specialty occupation visas</li>
+                                <li>L-1 intracompany transfers</li>
+                                <li>O-1 extraordinary ability visas</li>
+                                <li>PERM labor certifications</li>
+                            </ul>
+                            <button class="btn btn-outline" onclick="navigateToPage('contact')">Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="https://images.pexels.com/photos/8112180/pexels-photo-8112180.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Citizenship and naturalization">
+                        </div>
+                        <div class="service-content">
+                            <h3>Citizenship & Naturalization</h3>
+                            <p>Take the final step in your immigration journey. We guide you through the citizenship application and naturalization process.</p>
+                            <ul class="service-list">
+                                <li>N-400 citizenship applications</li>
+                                <li>Naturalization interview preparation</li>
+                                <li>Derivative citizenship claims</li>
+                                <li>Certificate of citizenship</li>
+                            </ul>
+                            <button class="btn btn-outline" onclick="navigateToPage('contact')">Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="https://images.pexels.com/photos/5668473/pexels-photo-5668473.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Business immigration">
+                        </div>
+                        <div class="service-content">
+                            <h3>Business Immigration</h3>
+                            <p>Support your company's global workforce. We help businesses sponsor foreign workers and investors establish operations in the U.S.</p>
+                            <ul class="service-list">
+                                <li>E-2 investor visas</li>
+                                <li>EB-5 immigrant investor program</li>
+                                <li>Corporate compliance</li>
+                                <li>I-9 employment verification</li>
+                            </ul>
+                            <button class="btn btn-outline" onclick="navigateToPage('contact')">Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="https://images.pexels.com/photos/5669619/pexels-photo-5669619.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Deportation defense">
+                        </div>
+                        <div class="service-content">
+                            <h3>Deportation Defense</h3>
+                            <p>Protect your right to remain in the United States. Our attorneys provide aggressive representation in removal proceedings.</p>
+                            <ul class="service-list">
+                                <li>Immigration court representation</li>
+                                <li>Cancellation of removal</li>
+                                <li>Asylum applications</li>
+                                <li>Appeals and motions</li>
+                            </ul>
+                            <button class="btn btn-outline" onclick="navigateToPage('contact')">Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="https://images.pexels.com/photos/6077447/pexels-photo-6077447.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Student visas">
+                        </div>
+                        <div class="service-content">
+                            <h3>Student & Exchange Visas</h3>
+                            <p>Pursue educational opportunities in the United States. We assist students and exchange visitors with visa applications.</p>
+                            <ul class="service-list">
+                                <li>F-1 student visas</li>
+                                <li>J-1 exchange visitor visas</li>
+                                <li>OPT and CPT applications</li>
+                                <li>Change of status petitions</li>
+                            </ul>
+                            <button class="btn btn-outline" onclick="navigateToPage('contact')">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1>About Our Firm</h1>
+                    <p>Dedicated to excellence in immigration law</p>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <div class="container">
+                    <div class="about-intro">
+                        <div class="about-text">
+                            <h2>Committed to Your Success</h2>
+                            <p>For over 25 years, Premier Immigration Law has been at the forefront of immigration legal services. Our firm was founded on the principle that everyone deserves access to quality legal representation in their pursuit of the American dream.</p>
+                            <p>We understand that immigration matters are deeply personal and can be overwhelming. Our team of experienced attorneys combines extensive legal knowledge with compassionate client service to guide you through every step of your immigration journey.</p>
+                            <p>Our success is measured by the families we reunite, the professionals we help build careers, and the businesses we assist in growing their operations. We take pride in our track record of successful case outcomes and the lasting relationships we build with our clients.</p>
+                        </div>
+                        <div class="about-image">
+                            <img src="https://images.pexels.com/photos/5669602/pexels-photo-5669602.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Immigration law office">
+                        </div>
+                    </div>
+
+                    <div class="team-section">
+                        <h2>Our Legal Team</h2>
+                        <div class="team-grid">
+                            <div class="team-member">
+                                <div class="member-image">
+                                    <img src="https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Attorney Sarah Martinez">
+                                </div>
+                                <h3>Sarah Martinez</h3>
+                                <p class="member-title">Senior Partner</p>
+                                <p class="member-bio">With 20 years of experience in immigration law, Sarah has successfully represented thousands of clients in complex immigration matters. She specializes in family-based immigration and deportation defense.</p>
+                            </div>
+
+                            <div class="team-member">
+                                <div class="member-image">
+                                    <img src="https://images.pexels.com/photos/3760263/pexels-photo-3760263.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Attorney Michael Chen">
+                                </div>
+                                <h3>Michael Chen</h3>
+                                <p class="member-title">Managing Partner</p>
+                                <p class="member-bio">Michael focuses on employment-based immigration and business visas. His expertise helps companies navigate complex immigration compliance and sponsor foreign workers effectively.</p>
+                            </div>
+
+                            <div class="team-member">
+                                <div class="member-image">
+                                    <img src="https://images.pexels.com/photos/3760607/pexels-photo-3760607.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Attorney David Anderson">
+                                </div>
+                                <h3>David Anderson</h3>
+                                <p class="member-title">Associate Attorney</p>
+                                <p class="member-bio">David brings fresh perspectives to our team with his background in international law. He specializes in investor visas and naturalization cases.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="values-section">
+                        <h2>Our Core Values</h2>
+                        <div class="values-grid">
+                            <div class="value-card">
+                                <h3>Integrity</h3>
+                                <p>We maintain the highest ethical standards in all our legal work and client interactions.</p>
+                            </div>
+                            <div class="value-card">
+                                <h3>Excellence</h3>
+                                <p>We strive for excellence in every case, staying current with immigration law changes and best practices.</p>
+                            </div>
+                            <div class="value-card">
+                                <h3>Compassion</h3>
+                                <p>We understand the human side of immigration law and treat every client with dignity and respect.</p>
+                            </div>
+                            <div class="value-card">
+                                <h3>Results</h3>
+                                <p>We are committed to achieving the best possible outcomes for our clients through diligent legal representation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Client Testimonials</h1>
+                    <p>Read what our clients say about working with us</p>
+                </div>
+            </div>
+
+            <div class="testimonials-content">
+                <div class="container">
+                    <div class="testimonials-grid">
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="testimonial-text">"Premier Immigration Law helped my family reunite after years of separation. Their professionalism and dedication made a difficult process manageable. I cannot thank them enough for bringing my wife and children to the United States."</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Client testimonial">
+                                </div>
+                                <div class="author-info">
+                                    <p class="author-name">John D.</p>
+                                    <p class="author-title">Family Immigration Client</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="testimonial-text">"As a software engineer from India, I needed help with my H-1B visa. The team at Premier Immigration Law guided me through every step and kept me informed throughout the process. I received my approval in record time!"</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="https://images.pexels.com/photos/3763188/pexels-photo-3763188.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Client testimonial">
+                                </div>
+                                <div class="author-info">
+                                    <p class="author-name">Priya S.</p>
+                                    <p class="author-title">Employment Visa Client</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="testimonial-text">"I was facing deportation and felt hopeless. Sarah Martinez took my case and fought tirelessly for my right to stay. Thanks to her expertise, I won my case and can now continue building my life here. Forever grateful."</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Client testimonial">
+                                </div>
+                                <div class="author-info">
+                                    <p class="author-name">Maria G.</p>
+                                    <p class="author-title">Deportation Defense Client</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="testimonial-text">"Our company relies on Premier Immigration Law for all our foreign worker sponsorships. They handle everything efficiently and ensure we stay compliant with all immigration regulations. Highly recommended for businesses."</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="https://images.pexels.com/photos/3777931/pexels-photo-3777931.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Client testimonial">
+                                </div>
+                                <div class="author-info">
+                                    <p class="author-name">Robert K.</p>
+                                    <p class="author-title">Corporate Client</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="testimonial-text">"After living in the U.S. for 15 years, I finally became a citizen with help from Premier Immigration Law. They prepared me thoroughly for my interview and made the entire process stress-free. Best decision I made!"</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="https://images.pexels.com/photos/3777952/pexels-photo-3777952.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Client testimonial">
+                                </div>
+                                <div class="author-info">
+                                    <p class="author-name">Ahmed R.</p>
+                                    <p class="author-title">Naturalization Client</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="testimonial-text">"The multilingual support was crucial for my elderly parents who don't speak English well. The team communicated with them in their native language and made them feel comfortable throughout the green card process."</p>
+                            <div class="testimonial-author">
+                                <div class="author-image">
+                                    <img src="https://images.pexels.com/photos/2726111/pexels-photo-2726111.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Client testimonial">
+                                </div>
+                                <div class="author-info">
+                                    <p class="author-name">Lisa T.</p>
+                                    <p class="author-title">Family Immigration Client</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stats-section">
+                        <h2>Our Track Record</h2>
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-number">5,000+</div>
+                                <div class="stat-label">Cases Successfully Resolved</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">98%</div>
+                                <div class="stat-label">Client Satisfaction Rate</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">25+</div>
+                                <div class="stat-label">Years of Experience</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">15+</div>
+                                <div class="stat-label">Languages Spoken</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="page">
+            <div class="page-header">
+                <div class="container">
+                    <h1>Contact Us</h1>
+                    <p>Schedule your consultation today</p>
+                </div>
+            </div>
+
+            <div class="contact-content">
+                <div class="container">
+                    <div class="contact-grid">
+                        <div class="contact-info">
+                            <h2>Get in Touch</h2>
+                            <p>Ready to start your immigration journey? Contact us today to schedule a confidential consultation with one of our experienced immigration attorneys.</p>
+
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2">
+                                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                            <circle cx="12" cy="10" r="3"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3>Office Address</h3>
+                                        <p>123 Legal Plaza, Suite 500<br>New York, NY 10001</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2">
+                                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3>Phone</h3>
+                                        <p>(555) 123-4567</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2">
+                                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                            <polyline points="22,6 12,13 2,6"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3>Email</h3>
+                                        <p>info@premierimmigrationlaw.com</p>
+                                    </div>
+                                </div>
+
+                                <div class="contact-item">
+                                    <div class="contact-icon">
+                                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"/>
+                                            <polyline points="12 6 12 12 16 14"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3>Office Hours</h3>
+                                        <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 2:00 PM<br>Sunday: Closed</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-form-wrapper">
+                            <form id="contactForm" class="contact-form">
+                                <h3>Request a Consultation</h3>
+                                <div class="form-group">
+                                    <label for="name">Full Name *</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="service">Service Needed *</label>
+                                    <select id="service" name="service" required>
+                                        <option value="">Select a service</option>
+                                        <option value="family">Family-Based Immigration</option>
+                                        <option value="employment">Employment-Based Visas</option>
+                                        <option value="citizenship">Citizenship & Naturalization</option>
+                                        <option value="business">Business Immigration</option>
+                                        <option value="deportation">Deportation Defense</option>
+                                        <option value="student">Student & Exchange Visas</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Tell Us About Your Case *</label>
+                                    <textarea id="message" name="message" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Submit Request</button>
+                                <p class="form-note">* All consultations are confidential and protected by attorney-client privilege.</p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Premier Immigration Law</h4>
+                    <p>Your trusted partner in navigating U.S. immigration law. We are committed to providing excellent legal services with integrity and compassion.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home" onclick="navigateToPage('home')">Home</a></li>
+                        <li><a href="#services" onclick="navigateToPage('services')">Services</a></li>
+                        <li><a href="#about" onclick="navigateToPage('about')">About</a></li>
+                        <li><a href="#testimonials" onclick="navigateToPage('testimonials')">Testimonials</a></li>
+                        <li><a href="#contact" onclick="navigateToPage('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal Services</h4>
+                    <ul>
+                        <li>Family Immigration</li>
+                        <li>Employment Visas</li>
+                        <li>Citizenship</li>
+                        <li>Business Immigration</li>
+                        <li>Deportation Defense</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>123 Legal Plaza, Suite 500<br>New York, NY 10001</p>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Email: info@premierimmigrationlaw.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Premier Immigration Law. All rights reserved. | Attorney Advertising | Prior results do not guarantee a similar outcome.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
